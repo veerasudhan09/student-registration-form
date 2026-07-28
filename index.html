@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>student form</title>
+    <link rel="stylesheet" href="style.css">
+
+<body>
+    <div class="container">
+        <div class="navbar">
+            <div class="icon">
+                <h1 class="logo"> Form</h1>
+            </div>
+
+            <div class="menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+            <div class="search">
+                <input class="srch text-uppercase" type="search" name="" placeholder="type to text">
+                <a href="#"><button class="btn">search</button></a>
+            </div>
+
+        </div>
+        <div class="content">
+            <h1>STUDENT REGISTRATION <br><span> Register for Admission Today</span></h1>
+            <p>Welcome to the Student Registration Portal.<br> This platform is designed to simplify the admission
+                process
+                for students. <br>
+                Through this online registration system, students can easily submit their personal, <br>academic, and
+                contact information
+                from anywhere at any time.</p>
+            <p>Our goal is to provide a fast, secure, and user-friendly registration experience. <br> Students can
+                choose
+                their preferred courses,<br>
+                update their details, and complete the enrollment process without paperwork.</p>
+
+            <button class="cnt"><a href="#main">JOIN US</a></button>
+
+        </div>
+        <div class="form">
+            <h2>login here</h2>
+            <input type="mail" name="" placeholder="enter your email id">
+            <input type="password" name="" placeholder="enter your password">
+            <button class="bt"><a href="#">login</a></button>
+
+            <p class="link"> Dont't have an account <br>
+                <a href="#">sing up</a> here
+            </p>
+            <p class="liw">log in with</p>
+
+
+            <div class="icons">
+                <a href="#"><ion-icon name="logo-facebook"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-instagram"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-google"></ion-icon></a>
+                <a href="#"><ion-icon name="logo-skype"></ion-icon></a>
+            </div>
+        </div>
+          
+
+        
+    </div>
+
+
+    <!-- register from -->
+
+
+    <div id="main">
+
+        <div class="container2">
+
+            <h1 class="h1">Student Registration Form</h1>
+
+            <form id="studentForm"> 
+                <label for="Name">name</label>
+                <input type="text" id="name" placeholder="Enter Student Name" required><br>
+                 <label for="email">email</label>
+                <input type="email" id="email" placeholder="Enter Email" required><br>
+                <label for="course">course</label>
+                <input type="course" id="course" placeholder="Enter your course" required><br>
+
+                <!-- <select name="" id="course">
+            <option value="course">select the course</option>
+            <option value="">BBA</option>
+            <option value="">BCA</option>
+            <option value="">MCA</option>
+            <option value="">B,SC</option>
+            <option value="">M,SC</option>
+            <option value="">MBA</option>
+        </select> -->
+                 <label for="phone:no">phone:no</label>
+                <input type="tel" id="phone" placeholder="Enter Phone Number" required><br>
+
+                <button type="submit">Register</button>
+
+            </form>
+
+            <h2 class="h2">Registered Students</h2>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Phone</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentList">
+
+                </tbody>
+            </table>
+
+        </div>
+
+
+    </div>
+
+
+
+
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
